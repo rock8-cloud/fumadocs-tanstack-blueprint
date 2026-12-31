@@ -1,0 +1,46 @@
+---
+title: Write a page
+description: Add pages and put them in order.
+---
+
+Every page is a file in `content/docs`. The file name becomes the address, so `content/docs/getting-started.mdx` opens at `/docs/getting-started`.
+
+## Add a page
+
+<Steps>
+<Step>
+
+### Create the file
+
+```mdx title="content/docs/getting-started.mdx"
+---
+title: Getting started
+description: Set up your account in five minutes.
+---
+
+Write your text here.
+```
+
+</Step>
+<Step>
+
+### Add it to the menu
+
+List the page in `content/docs/meta.json`. The order there is the order in the menu.
+
+```json title="content/docs/meta.json"
+{
+  "pages": ["index", "getting-started"]
+}
+```
+
+</Step>
+</Steps>
+
+## Highlight something important
+
+<Callout title="Good to know">Use a callout for the one thing readers must not miss.</Callout>
+
+```mdx
+<Callout title="Good to know">Use a callout for the one thing readers must not miss.</Callout>
+```

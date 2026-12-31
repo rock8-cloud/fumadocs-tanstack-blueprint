@@ -1,0 +1,30 @@
+---
+title: Pictures and videos
+description: Show your product in action.
+---
+
+Pictures and videos live in the storage bucket, not in the code. The site serves them from `/media`, so the bucket can stay private and the links never expire.
+
+## Add a video
+
+Upload `tour.mp4` to the bucket, then add it to a page:
+
+```mdx
+<Video src="/media/tour.mp4" title="A tour of the dashboard" />
+```
+
+Add `poster="/media/tour.png"` to show a picture before the video starts.
+
+## Add a picture
+
+```mdx
+![The dashboard with three projects](/media/dashboard.png)
+```
+
+## Supported files
+
+Videos can be `mp4` or `webm`. Pictures can be `png`, `jpg`, `gif`, `webp` or `avif`.
+
+<Callout type="warn" title="These files are public">
+  Anyone can open a picture or video in the bucket if they know its name. Other file types are never served.
+</Callout>
